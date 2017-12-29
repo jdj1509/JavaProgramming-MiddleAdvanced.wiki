@@ -3,32 +3,30 @@
 > Test
 ````
 package jdj_level2;
-class info_sample{
-	public info_sample(int a,int b) {
+class info{
+	public info(int a,int b) {
 		System.out.println("입력한 정보로 셋팅.");
 	cost=a;
 	people=b;
 	}
-	public info_sample() {
+	public info() {
 		System.out.println("안녕하세요!!");
 	}
-	public info_sample(String goods_irum) {
-		System.out.println(goods_irum+"는 200원 입니다.");
+	public info(String irum) {
+		System.out.println(irum+"는 200원 입니다.");
 	}
 	private int cost;
 	private int people;
-	public void prn_calc()
-	{
+	public void prn_calc(){
 		System.out.printf("1인당 가격=%d 전체가격=%d\n",cost,cost*people);
 	}
 }
-public class Constructor2_1day
-{
+public class Constructor2_1day{
 public static void main(String[] args) {
-	info_sample mycost=new info_sample(5000,2);
-	info_sample mycost1=new info_sample("바나나");
-	mycost.prn_calc();
-  }
+	info cost=new info(5000,2);
+	info cost1=new info("바나나");
+	cost.prn_calc();
+   }
 }
 ````
 > 결과
