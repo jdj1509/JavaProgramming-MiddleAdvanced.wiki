@@ -169,14 +169,37 @@ public class Interface_4day {
 1. 클래스의 메소드를 선언만 하고 서브클래스에서 이를 정의하도록 함. (추상클래스와 비슷한 구조)
 2. implements=구현하다
 
-## 콜렉션 (collection)
+## ArryList class
 ### 5day
 > test
 ```
+package jdj_level2;
+import java.util.*;
 
+public class ArrayListClass_6day {
+	public static void main(String[] args) {
+		ArrayList<String> Mylist=new ArrayList<>();
+		Mylist.add("안녕");
+		Mylist.add("하");
+		Mylist.add("세요");
+		System.out.println(Mylist);          //집합
+		System.out.println(Mylist.get(1));   
+		System.out.println("현재 저장사이즈="+Mylist.size());
+		Mylist.add("바나나");
+		Mylist.add(2,"키위");
+		System.out.println(Mylist);
+		System.out.println("현재 저장사이즈="+Mylist.size());
+		Mylist.remove("키위");       //키위를 지운다.
+		System.out.println(Mylist);
+	}
+}
 ```
 > 결과
 ```
-
+[안녕, 하, 세요]
+하
+현재 저장사이즈=3
+[안녕, 하, 키위, 세요, 바나나]
+현재 저장사이즈=5
+[안녕, 하, 세요, 바나나]
 ```
-1. 
