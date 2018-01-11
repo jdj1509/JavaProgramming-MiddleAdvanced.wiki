@@ -127,14 +127,44 @@ public class Abstract_3day {
             :하위 클래스는 반드시 추상메소드를 전부 구현
 2. 추상클래스는 바로 객체를 생성하지 못한다.
 
-## 다중상속 (Multi Inheritance)
+## 인터페이스 (interface)
 ### 4day
 > test
 ```
+package jdj_level2;
+interface Intogether{
+	public void info_cost(int type_info);
+}
+class mng_banquet implements Intogether{
+	int inwon;
+	private int cost;
+	public void info_cost(int type_info) {
+		if(type_info==1)
+			cost=9000;
+		else if(type_info==2)
+			cost=15000;
+	}
+	public void info_prn() {
+		System.out.println("가격정보="+inwon*cost);
+	}
+}
 
+
+
+public class Interface_4day {
+	public static void main(String[] args) {
+		mng_banquet mybanquet=new mng_banquet();
+		mybanquet.inwon=5;
+		mybanquet.info_cost(2);
+		mybanquet.info_prn();
+		
+	}
+
+}
 ```
 > 결과
 ```
-
+가격정보=75000
 ```
-1. 다중상속: 여러 상위 클래스로부터 동시에 상속받는 것
+1. 클래스의 메소드를 선언만 하고 서브클래스에서 이를 정의하도록 함. (추상클래스와 비슷한 구조)
+2. implements=구현하다
