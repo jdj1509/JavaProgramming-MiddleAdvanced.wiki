@@ -168,3 +168,15 @@ public class Interface_4day {
 ```
 1. 클래스의 메소드를 선언만 하고 서브클래스에서 이를 정의하도록 함. (추상클래스와 비슷한 구조)
 2. implements=구현하다
+
+## 콜렉션 (collection)
+### 5day
+> test
+```
+
+```
+> 결과
+```
+
+```
+1. 
