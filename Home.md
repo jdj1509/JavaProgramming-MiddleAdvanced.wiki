@@ -283,3 +283,36 @@ public class HashSet1_7day {
 1. Set 인터페이스 : 자료순서를 유지하지 않고 중복을 허용하지 않음
 2. HashSet : 내부적으로 해싱을 이용하여 구현
 3. HashSet은 중복을 허용하지 않는다. ☆
+> test2
+```
+package jdj_level2;
+import java.util.*;
+public class HashSet2_7day {
+
+	public static void main(String[] args) {
+		String[] a= {"사과","배","감"};
+		Set<String>b=new HashSet<>();
+        for(String c:a)
+        	b.add(c);
+        
+        Set<String>Myset=new HashSet<>();
+        Myset.add("사과");
+        Myset.add("배");
+        Myset.add("감");
+        Myset.add("감");
+        System.out.println("b요소의 코드="+b.hashCode());
+        System.out.println("Mya요소의 코드="+Myset.hashCode());
+        System.out.println("두 객체가 같은지 여부="+(b==Myset));
+        System.out.println("두 객체가 같은지 여부2="+Myset.equals(b));
+	}
+}
+```
+> 결과
+```
+b요소의 코드=1665552
+Mya요소의 코드=1665552
+두 객체가 같은지 여부=false
+두 객체가 같은지 여부2=true
+```
+1. == : 참조하는 주소가 똑같나?
+2. equals : 내용이 똑같나?
