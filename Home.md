@@ -191,6 +191,13 @@ public class ArrayListClass_6day {
 		System.out.println("현재 저장사이즈="+Mylist.size());
 		Mylist.remove("키위");       //키위를 지운다.
 		System.out.println(Mylist);
+		Mylist.set(2, "이름");       //2번째를 수정한다.
+		System.out.println(Mylist);
+		for(int i=0;i<Mylist.size();i++) {
+			System.out.println(Mylist.get(i)+"/");
+		}
+		for(String a : Mylist)
+			System.out.println(a +"/");
 	}
 }
 ```
@@ -202,4 +209,12 @@ public class ArrayListClass_6day {
 [안녕, 하, 키위, 세요, 바나나]
 현재 저장사이즈=5
 [안녕, 하, 세요, 바나나]
+안녕/
+하/
+이름/
+바나나/
+안녕/
+하/
+이름/
+바나나/
 ```
