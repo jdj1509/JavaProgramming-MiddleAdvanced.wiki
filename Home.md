@@ -316,3 +316,45 @@ Mya요소의 코드=1665552
 ```
 1. == : 참조하는 주소가 똑같나?
 2. equals : 내용이 똑같나?
+
+## HashMap
+### 7day
+> test
+```
+package jdj_level2;
+import java.util.*;
+public class HashMap2_8day {
+	public static void main(String[] args) {
+		Map<String,Integer>A=new HashMap<>();
+		A.put("바나나",1000);
+		A.put("사과",2000);
+		A.put("딸기",1000);
+		A.put("배",3000);
+		A.put("감",4000);
+		System.out.println("키갑="+A.keySet());
+		System.out.println("결과값"+A.entrySet());
+		int i=0;
+		for(String k:A.keySet()) {
+			i=i+1;
+			System.out.println(i+"번 상품의 가격정보="+A.get(k));
+		}
+		Iterator<String> B=A.keySet().iterator();
+		while(B.hasNext()) {
+			String k=B.next();
+			System.out.print("과일명:"+k+" 가격:"+A.get(k));
+		}
+	}
+}
+```
+> 결과
+```
+키갑=[배, 감, 사과, 바나나, 딸기]
+결과값[배=3000, 감=4000, 사과=2000, 바나나=1000, 딸기=1000]
+1번 상품의 가격정보=3000
+2번 상품의 가격정보=4000
+3번 상품의 가격정보=2000
+4번 상품의 가격정보=1000
+5번 상품의 가격정보=1000
+과일명:배가격:3000과일명:감가격:4000과일명:사과가격:2000과일명:바나나가격:1000과일명:딸기가격:1000
+```
+1. 값은 중복될 수 있지만, 키는 중복될 수 없다.
