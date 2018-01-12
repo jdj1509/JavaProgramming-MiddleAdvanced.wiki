@@ -116,7 +116,6 @@ public class Abstract_3day {
         Mybirth.res_info("홍길동",8);
         Mybirth.tot_pay(18000, 100000);
 	}
-
 }
 ```
 > 결과
@@ -149,8 +148,6 @@ class mng_banquet implements Intogether{
 	}
 }
 
-
-
 public class Interface_4day {
 	public static void main(String[] args) {
 		mng_banquet mybanquet=new mng_banquet();
@@ -159,7 +156,6 @@ public class Interface_4day {
 		mybanquet.info_prn();
 		
 	}
-
 }
 ```
 > 결과
@@ -242,7 +238,6 @@ public class ArryList2 {
 		Myb.add(2,25);
 		System.out.println("리스트변환결과"+Myb);			
 	}
-
 }
 ```
 > 결과
@@ -270,7 +265,6 @@ public class HashSet1_7day {
 		if(a.contains("바나나")==true)
 			System.out.println("바나나는 존재하는 항목입니다.");
 	}
-
 }
 ```
 > 결과
@@ -318,7 +312,7 @@ Mya요소의 코드=1665552
 2. equals : 내용이 똑같나?
 
 ## HashMap
-### 7day
+### 8day
 > test
 ```
 package jdj_level2;
@@ -358,3 +352,14 @@ public class HashMap2_8day {
 과일명:배가격:3000과일명:감가격:4000과일명:사과가격:2000과일명:바나나가격:1000과일명:딸기가격:1000
 ```
 1. 값은 중복될 수 있지만, 키는 중복될 수 없다.
+
+## 제네릭(generic)
+### 9day
+> test
+```
+
+```
+> 결과
+```
+
+```
