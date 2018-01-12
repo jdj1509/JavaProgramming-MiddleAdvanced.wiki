@@ -363,3 +363,4 @@ public class HashMap2_8day {
 ```
 
 ```
+1. generic:클래스 내부에서 사용할 자료형을 미리 정의하여 타입의 안정성을 제공하는 기능
