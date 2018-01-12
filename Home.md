@@ -256,10 +256,30 @@ public class ArryList2 {
 ### 7day
 > test
 ```
+package jdj_level2;
+import java.util.*;
+public class HashSet1_7day {
+	public static void main(String[] args) {
+		Set<String>a=new HashSet<>();
+		a.add("바나나");
+		a.add("배");
+		a.add("사과");
+		a.add("사과");
+		System.out.println("항목="+a);
+		System.out.println("원소개수="+a.size());
+		if(a.contains("바나나")==true)
+			System.out.println("바나나는 존재하는 항목입니다.");
+	}
 
+}
 ```
 > 결과
 ```
+항목=[배, 사과, 바나나]
+원소개수=3
+바나나는 존재하는 항목입니다.
+
 ```
 1. Set 인터페이스 : 자료순서를 유지하지 않고 중복을 허용하지 않음
 2. HashSet : 내부적으로 해싱을 이용하여 구현
+3. HashSet은 중복을 허용하지 않는다. ☆
