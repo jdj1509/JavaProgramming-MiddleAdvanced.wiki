@@ -218,3 +218,14 @@ public class ArrayListClass_6day {
 이름/
 바나나/
 ```
+
+## ArrayList2
+### 6day
+> test
+```
+
+```
+> 결과
+```
+
+```
