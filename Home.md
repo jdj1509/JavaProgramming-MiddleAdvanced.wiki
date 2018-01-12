@@ -357,10 +357,27 @@ public class HashMap2_8day {
 ### 9day
 > test
 ```
+package jdj_level2;
+class MakeGeneric<T>{
+	private T object;
+	public void makeget() {
+		System.out.println("전달받은 값="+this.object);
+	}
+		public void makeset(T object) {
+			this.object=object;
+		}
+}
+public class Generic_9day {
 
+	public static void main(String[] args) {
+		MakeGeneric<String>A=new MakeGeneric<>();
+		A.makeset("바나나");
+		A.makeget();
+	}
+}
 ```
 > 결과
 ```
-
+전달받은 값=바나나
 ```
 1. generic:클래스 내부에서 사용할 자료형을 미리 정의하여 타입의 안정성을 제공하는 기능
