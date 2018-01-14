@@ -549,5 +549,40 @@ public class Scanner_14day {
 일 차이=-3
 ```
 * 예외처리:프로그램 실행시 발생할 수 있는 예외적 상황을 의미->예외 바생시 예외클래스의 오브젝트가 생성
-## 
+## File class
 ### 15day
+> Test
+```
+package jdj_level2;
+import java.io.File;
+public class FileClass_15day {
+
+	public static void main(String[] args) {
+		//파일을 출력
+		File f=new File("d:\파일이름.txt");
+		if(f.exists()) {
+			System.out.println("파일의 경로:"+f.getAbsolutePath());		
+		}
+		//파일이름 변경
+		File f1=new File("d:\파일이름1.txt");
+		File f2=new File("d:\파일이름2.txt");
+		if(f1.exists()) {
+			f1.renameTo(f2);
+			System.out.println("이름이 변경되었습니다."); 
+		}
+		//모든 폴더 출력
+		File[] ff=new File("d:\파일리스트").listFiles();
+		for(int i=0;i<ff.length;i++) {
+			if(ff[i].isDirectory())
+			System.out.println("폴더명="+ff[i]);
+			else
+				continue;
+		}
+		//파일을 가져오기
+		File[] ff=new File("d:\폴더명").listFiles();
+		for(int i=0;i<ff.length;i++) {
+			System.out.println("파일목록="+ff[i]);
+		}
+	}
+}
+```
