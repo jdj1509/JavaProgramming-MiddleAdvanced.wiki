@@ -424,13 +424,59 @@ public class StringClass_11day {
 ```
 1. String:변경이 불가능한 class이다.
 
-## StringBuffer Class
+## StringBuffer, String joiner
 ### 13day
-> Test
+> Test1[StringBuffer]
 ```
-
+package jdj_level2;
+public class StringBufferClass_12day {
+	public static void main(String[] args) {
+		String a="oracle";
+		String b="java";
+		StringBuffer ab=new StringBuffer();
+		ab.append(a);           //추가
+		ab.append(b);
+		String joinresult=ab.toString();
+		System.out.println(joinresult);
+	}
+}
 ```
 > 결과
 ```
-
+oraclejava
 ```
+1. StringBuffer=StringBuilder(연산속도가 더 빠름)
+2. StringBuffer:문자열의 지속적 변경이나 조정 작업 등에 빠르게 동작하기 위한 클래스
+> Test2[StringJoiner]
+```
+package jdj_level2;
+import java.util.Arrays;
+import java.util.StringJoiner;
+import java.util.*;
+public class StringJoiner_12day {
+	public static void main(String[] args) {
+		StringJoiner a=new StringJoiner("/","(",")").add("사과").add("사과"); 
+		                              //구분자 /를 추가,제일앞자리에(,뒷자리에)추가
+		a.add("사과");        //요소추가
+		a.add("바나나");
+		a.add("딸기");
+		String result=a.toString();
+		//=String result=new StringJoiner("-").add("사과").add("바나나").add("딸기");
+		System.out.println("결과는="+result);		
+        //기본 join
+		String join1=String.join(",", "바나나","딸기","사과");  
+		System.out.println("결과="+join1);
+		//배열에서 join메소드
+		String[] arr= {"사과","바나나","딸기"};
+		String A=String.join("/", arr);
+		System.out.println("결과="+A);		
+	}
+}
+```
+> 결과
+```
+결과는=(사과/사과/사과/바나나/딸기)
+결과=바나나,딸기,사과
+결과=사과/바나나/딸기
+```
+1. StringJoiner:문자열 연결시 구분자를 추가.
