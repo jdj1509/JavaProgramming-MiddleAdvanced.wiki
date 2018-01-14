@@ -393,7 +393,7 @@ public class StringClass_11day {
 		String A="안녕";
 		String B="자바";
 		String C="자바자바";
-		if((result=B.compareTo(C))==0) {
+		if((result=B.compareTo(C))==0) {            //두 string 객체안의 문자열 비교(=0,>1,<-1)
 			System.out.println("일치합니다.");
 		}
 		else {
@@ -423,3 +423,14 @@ public class StringClass_11day {
 해당문자가 5번째 존재합니다.
 ```
 1. String:변경이 불가능한 class이다.
+
+## StringBuffer Class
+### 13day
+> Test
+```
+
+```
+> 결과
+```
+
+```
