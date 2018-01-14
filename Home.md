@@ -526,7 +526,10 @@ public class Scanner_14day {
 		
 		LocalDate mydate=LocalDate.now();
 		LocalDate yourdate=LocalDate.of(2017,3,11);
-		Period p=mydate.until(yourdate);
+		/*until메소드를 이용한 날짜 차이계산
+		Period p=mydate.until(yourdate);*/
+		//period의 between메소드를 이용한 날짜 차이계산
+		Period p=Period.between(mydate, yourdate);
 		System.out.println("년도 차이="+p.getYears());
 		System.out.println("개월 차이="+p.getMonths());
 		System.out.println("일 차이="+p.getDays());
@@ -536,11 +539,11 @@ public class Scanner_14day {
 > 결과
 ```
 년도 입력
-1998
+2000             //입력
 월입력
-1
+12               //입력
 일  입력
-23
+22               //입력
 년도 차이=0
 개월 차이=-10
 일 차이=-3
