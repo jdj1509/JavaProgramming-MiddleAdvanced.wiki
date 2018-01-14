@@ -381,3 +381,45 @@ public class Generic_9day {
 전달받은 값=바나나
 ```
 1. generic:클래스 내부에서 사용할 자료형을 미리 정의하여 타입의 안정성을 제공하는 기능
+
+## 문자열 (String class)
+### 11day
+>Test
+```
+package jdj_level2;
+public class StringClass_11day {
+	public static void main(String[] args) {
+		int result;
+		String A="안녕";
+		String B="자바";
+		String C="자바자바";
+		if((result=B.compareTo(C))==0) {
+			System.out.println("일치합니다.");
+		}
+		else {
+			System.out.println("불일치합니다. 결과값="+result);
+		}
+		int i;
+		String a="good python program";
+		String b=a.substring(5); //a의 다섯번째 문자부터 끝까지 b에 저장.
+		String c=a.replaceAll("python", "java");  //문자열 python을 java로 바꾼다
+		System.out.println("5번째 이후 문자열="+b);
+		System.out.println("변경된 문자열="+c);
+		i=c.indexOf('j');               //J라는 문자열을 찾는다.
+		if(i==-1) {                
+			System.out.println("해당문자가 존재하지 않음.");
+		}
+		else {
+			System.out.println("해당문자가 "+i+"번째 존재합니다.");
+		}
+	}
+}
+```
+> 결과
+```
+불일치합니다. 결과값=-2
+5번째 이후 문자열=python program
+변경된 문자열=good java program
+해당문자가 5번째 존재합니다.
+```
+1. String:변경이 불가능한 class이다.
