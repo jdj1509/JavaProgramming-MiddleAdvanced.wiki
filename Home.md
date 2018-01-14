@@ -425,7 +425,7 @@ public class StringClass_11day {
 1. String:변경이 불가능한 class이다.
 
 ## StringBuffer, String joiner
-### 13day
+### 12day
 > Test1[StringBuffer]
 ```
 package jdj_level2;
@@ -480,3 +480,37 @@ public class StringJoiner_12day {
 결과=사과/바나나/딸기
 ```
 1. StringJoiner:문자열 연결시 구분자를 추가.
+
+## Calendar class
+### 13day
+> Test
+```
+package jdj_level2;
+import java.util.Calendar;
+public class CalendarClass_13day {
+	public static void main(String[] args) {
+		int y,m,d;
+		Calendar A=Calendar.getInstance();    //new연산자 대신 getInstance 사용.
+		y=A.get(A.YEAR);
+		m=A.get(A.MONTH);                 //MONTH는 0부터 시작.
+		d=A.get(A.DATE);
+		System.out.println("현재년도:"+y+"년"+(m+1)+"월"+d+"일");
+	}
+}
+```
+> 결과
+```
+현재년도:2018년1월14일
+```
+1. calendar class:날짜,시간을 제공.
+
+## SimpleDateformat
+### 14day
+> Test
+```
+
+```
+> 결과
+```
+
+```
